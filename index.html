@@ -5,7 +5,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="description" content="گروه مهندسی DADnet؛ راهکارهای هوشمند ارتباطی و امنیتی">
 <title>DADnet | گروه مهندسی دادنت</title>
-
 <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
 
 <style>
@@ -24,9 +23,7 @@
   padding:0;
 }
 
-html {
-  scroll-behavior:smooth;
-}
+html { scroll-behavior:smooth; }
 
 body {
   background:var(--bg);
@@ -60,21 +57,16 @@ header {
   gap:13px;
 }
 
-.logo {
+.logo-image {
   width:55px;
   height:55px;
-  border-radius:15px;
-  background:linear-gradient(135deg,#0877e9,#35c8ff);
-  display:grid;
-  place-items:center;
-  font-size:22px;
-  font-weight:900;
-  color:white;
+  object-fit:contain;
+  border-radius:12px;
+  background:#fff;
+  padding:3px;
 }
 
-.brand h2 {
-  font-size:21px;
-}
+.brand h2 { font-size:21px; }
 
 .brand small {
   color:var(--muted);
@@ -93,9 +85,7 @@ nav a {
   font-size:13px;
 }
 
-nav a:hover {
-  color:var(--cyan);
-}
+nav a:hover { color:var(--cyan); }
 
 .hero {
   min-height:570px;
@@ -118,9 +108,7 @@ nav a:hover {
   margin:15px 0;
 }
 
-.hero h1 span {
-  color:var(--cyan);
-}
+.hero h1 span { color:var(--cyan); }
 
 .hero p {
   color:var(--muted);
@@ -146,13 +134,9 @@ nav a:hover {
   font-weight:700;
 }
 
-.section {
-  padding:75px 0;
-}
+.section { padding:75px 0; }
 
-.section.alt {
-  background:#09182c;
-}
+.section.alt { background:#09182c; }
 
 .heading {
   text-align:center;
@@ -226,9 +210,7 @@ nav a:hover {
   font-size:25px;
 }
 
-.stat small {
-  color:var(--muted);
-}
+.stat small { color:var(--muted); }
 
 .services {
   display:grid;
@@ -249,9 +231,7 @@ nav a:hover {
   object-fit:cover;
 }
 
-.service-content {
-  padding:20px;
-}
+.service-content { padding:20px; }
 
 .service h3 {
   font-size:18px;
@@ -283,9 +263,7 @@ nav a:hover {
   display:block;
 }
 
-.work-content {
-  padding:20px;
-}
+.work-content { padding:20px; }
 
 .work h3 {
   margin-bottom:7px;
@@ -310,9 +288,7 @@ nav a:hover {
   border:1px solid #1b4269;
 }
 
-.contact-box h3 {
-  margin-bottom:15px;
-}
+.contact-box h3 { margin-bottom:15px; }
 
 .contact-box p {
   color:var(--muted);
@@ -340,27 +316,11 @@ footer {
 }
 
 @media(max-width:800px) {
-  .hero,
-  .about,
-  .contact {
-    grid-template-columns:1fr;
-  }
-
-  .hero {
-    text-align:center;
-  }
-
-  .hero p {
-    margin:auto;
-  }
-
-  .hero img {
-    height:280px;
-  }
-
-  .services {
-    grid-template-columns:repeat(2,1fr);
-  }
+  .hero,.about,.contact { grid-template-columns:1fr; }
+  .hero { text-align:center; }
+  .hero p { margin:auto; }
+  .hero img { height:280px; }
+  .services { grid-template-columns:repeat(2,1fr); }
 }
 
 @media(max-width:550px) {
@@ -369,19 +329,9 @@ footer {
     justify-content:center;
     gap:13px;
   }
-
-  .services,
-  .gallery {
-    grid-template-columns:1fr;
-  }
-
-  .heading h2 {
-    font-size:26px;
-  }
-
-  .section {
-    padding:55px 0;
-  }
+  .services,.gallery { grid-template-columns:1fr; }
+  .heading h2 { font-size:26px; }
+  .section { padding:55px 0; }
 }
 </style>
 </head>
@@ -391,7 +341,7 @@ footer {
 <header>
   <div class="container nav">
     <div class="brand">
-      <div class="logo">D</div>
+      <img class="logo-image original-image" data-image="0" alt="لوگوی DADnet">
       <div>
         <h2>DADnet</h2>
         <small>گروه مهندسی دادنت</small>
@@ -412,25 +362,17 @@ footer {
 <section class="container hero">
   <div>
     <div class="tag">● راهکارهای هوشمند ارتباطی و امنیتی</div>
-
-    <h1>
-      ارتباطی مطمئن،<br>
-      <span>زیرساختی هوشمند</span>
-    </h1>
-
+    <h1>ارتباطی مطمئن،<br><span>زیرساختی هوشمند</span></h1>
     <p>
       گروه مهندسی DADnet با بیش از ۳۰ سال تجربه،
       همراه سازمان‌ها و کسب‌وکارها در طراحی، اجرا،
       ارتقا و پشتیبانی زیرساخت‌های ارتباطی و امنیتی است.
     </p>
-
     <a class="text-link" href="#contact">درخواست مشاوره ←</a>
     <a class="text-link" href="#works">مشاهده نمونه‌کارها ←</a>
   </div>
 
-  <img
-    src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=1000"
-    alt="زیرساخت شبکه و سرور">
+  <img class="original-image" data-image="2" alt="نمونه کار دکل مخابراتی">
 </section>
 
 <section class="section alt" id="about">
@@ -463,9 +405,7 @@ footer {
         </div>
       </div>
 
-      <img
-        src="https://images.unsplash.com/photo-1581092921461-eab62e97a780?w=900"
-        alt="تجهیزات مهندسی و ارتباطی">
+      <img class="original-image" data-image="3" alt="نمونه کار فنی و کابل کشی">
     </div>
   </div>
 </section>
@@ -480,7 +420,7 @@ footer {
     <div class="services">
 
       <article class="service">
-        <img src="https://images.unsplash.com/photo-1551703599-6b3e8379aa8f?w=800" alt="شبکه">
+        <img class="original-image" data-image="2" alt="شبکه و تجهیزات">
         <div class="service-content">
           <h3>طراحی و اجرای شبکه</h3>
           <p>طراحی، پیاده‌سازی و ارتقای زیرساخت شبکه‌های کامپیوتری.</p>
@@ -488,7 +428,7 @@ footer {
       </article>
 
       <article class="service">
-        <img src="https://images.unsplash.com/photo-1558008258-3256797b43f3?w=800" alt="دوربین امنیتی">
+        <img class="original-image" data-image="4" alt="خدمات امنیتی">
         <div class="service-content">
           <h3>دوربین مداربسته</h3>
           <p>راهکارهای نظارت تصویری و سیستم‌های امنیتی.</p>
@@ -496,7 +436,7 @@ footer {
       </article>
 
       <article class="service">
-        <img src="https://images.unsplash.com/photo-1523961131990-5ea7c61b2107?w=800" alt="ارتباطات">
+        <img class="original-image" data-image="3" alt="ارتباطات">
         <div class="service-content">
           <h3>سانترال و VoIP</h3>
           <p>طراحی و راه‌اندازی سیستم‌های تلفنی و ارتباطات سازمانی.</p>
@@ -504,7 +444,7 @@ footer {
       </article>
 
       <article class="service">
-        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=800" alt="تجهیزات الکترونیکی">
+        <img class="original-image" data-image="4" alt="تجهیزات ارتباطی">
         <div class="service-content">
           <h3>تجهیزات ارتباطی</h3>
           <p>تأمین و راه‌اندازی تجهیزات مورد نیاز زیرساخت ارتباطی.</p>
@@ -512,7 +452,7 @@ footer {
       </article>
 
       <article class="service">
-        <img src="https://images.unsplash.com/photo-1544197150-b99a580bb7a8?w=800" alt="تجهیزات شبکه">
+        <img class="original-image" data-image="2" alt="تجهیزات شبکه">
         <div class="service-content">
           <h3>تجهیزات MikroTik</h3>
           <p>پیکربندی و مدیریت تجهیزات مسیریابی و شبکه.</p>
@@ -520,7 +460,7 @@ footer {
       </article>
 
       <article class="service">
-        <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=800" alt="پشتیبانی فناوری">
+        <img class="original-image" data-image="3" alt="پشتیبانی فناوری">
         <div class="service-content">
           <h3>پشتیبانی و نگهداری</h3>
           <p>بررسی، نگهداری و پشتیبانی زیرساخت‌های ارتباطی.</p>
@@ -542,34 +482,34 @@ footer {
     <div class="gallery">
 
       <article class="work">
-        <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=900" alt="مرکز داده">
+        <img class="original-image" data-image="2" alt="نصب تجهیزات روی دکل مخابراتی">
         <div class="work-content">
-          <h3>زیرساخت و اتاق سرور</h3>
-          <p>طراحی و اجرای زیرساخت‌های شبکه و مراکز داده.</p>
+          <h3>نصب تجهیزات روی دکل مخابراتی</h3>
+          <p>نمونه‌ای از فعالیت‌های اجرایی گروه مهندسی دادنت.</p>
         </div>
       </article>
 
       <article class="work">
-        <img src="https://images.unsplash.com/photo-1558008258-3256797b43f3?w=900" alt="سیستم نظارتی">
+        <img class="original-image" data-image="3" alt="کابل کشی تجهیزات دکل">
         <div class="work-content">
-          <h3>سیستم‌های نظارت تصویری</h3>
-          <p>راهکارهای امنیتی و نظارت تصویری.</p>
+          <h3>کابل‌کشی و تجهیزات دکل</h3>
+          <p>فعالیت‌های فنی و اجرای زیرساخت‌های ارتباطی.</p>
         </div>
       </article>
 
       <article class="work">
-        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=900" alt="تجهیزات شبکه">
+        <img class="original-image" data-image="4" alt="پوستر معرفی خدمات DADnet">
         <div class="work-content">
-          <h3>تجهیزات و ارتباطات شبکه</h3>
-          <p>تجهیز و راه‌اندازی شبکه‌های ارتباطی.</p>
+          <h3>معرفی خدمات DADnet</h3>
+          <p>پوستر معرفی خدمات گروه مهندسی دادنت.</p>
         </div>
       </article>
 
       <article class="work">
-        <img src="https://images.unsplash.com/photo-1523961131990-5ea7c61b2107?w=900" alt="ارتباطات تلفنی">
+        <img class="original-image" data-image="1" alt="نشان گروه مهندسی DADnet">
         <div class="work-content">
-          <h3>سیستم‌های تلفنی سازمانی</h3>
-          <p>راهکارهای ارتباطی و سیستم‌های تلفنی.</p>
+          <h3>هویت بصری DADnet</h3>
+          <p>نشان رسمی گروه مهندسی دادنت.</p>
         </div>
       </article>
 
@@ -586,13 +526,10 @@ footer {
     </div>
 
     <div class="contact">
-
       <div class="contact-box">
         <h3>اطلاعات تماس</h3>
-
         <p>شماره تماس دفتر:</p>
         <a class="phone" href="tel:02188696374">02188696374</a>
-
         <p>شماره تماس همراه:</p>
         <a class="phone" href="tel:09123106944">09123106944</a>
       </div>
@@ -603,12 +540,11 @@ footer {
           ارائه‌دهنده راهکارهای هوشمند ارتباطی،
           شبکه، مخابرات و امنیت.
         </p>
-        <div style="margin-top:20px;color:#42caff;font-size:25px;font-weight:900">
-          DADnet Group
-        </div>
+        <img class="original-image" data-image="5"
+             alt="لوگوی DADnet Group"
+             style="width:180px;height:90px;object-fit:contain;margin-top:15px">
         <p>ارتباطی مطمئن، زیرساختی هوشمند.</p>
       </div>
-
     </div>
   </div>
 </section>
@@ -622,6 +558,37 @@ footer {
     DADnet Engineering Group
   </div>
 </footer>
+
+<script>
+(async function() {
+  const oldSite =
+    "https://raw.githubusercontent.com/ildabzad92-ctrl/Dadnet/3e1750754a31cf54c5cc5d1b225eb68bbc4f8260/DADnet-website.html";
+
+  try {
+    const response = await fetch(oldSite);
+
+    if (!response.ok) {
+      throw new Error("دریافت تصاویر با خطا روبه‌رو شد.");
+    }
+
+    const html = await response.text();
+    const documentOld = new DOMParser().parseFromString(html, "text/html");
+    const oldImages = [...documentOld.querySelectorAll("img")];
+
+    document.querySelectorAll(".original-image").forEach(img => {
+      const index = Number(img.dataset.image);
+      const oldImage = oldImages[index];
+
+      if (oldImage && oldImage.getAttribute("src")) {
+        img.src = oldImage.getAttribute("src");
+      }
+    });
+
+  } catch (error) {
+    console.error("خطا در بارگذاری تصاویر اصلی DADnet:", error);
+  }
+})();
+</script>
 
 </body>
 </html>
