@@ -173,9 +173,70 @@ footer{padding:24px 0;border-top:1px solid var(--line);color:#8298b8;text-align:
 </main>
 <footer><div class="container">© تمامی حقوق برای گروه مهندسی DADnet محفوظ است.</div></footer>
 <script>
-const btn=document.getElementById('menuBtn'), menu=document.getElementById('menu');
-btn.addEventListener('click',()=>{const open=menu.classList.toggle('open');btn.setAttribute('aria-expanded',open?'true':'false')});
-menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{menu.classList.remove('open');btn.setAttribute('aria-expanded','false')}));
-document.addEventListener('click',e=>{if(!menu.contains(e.target)&&!btn.contains(e.target)){menu.classList.remove('open');btn.setAttribute('aria-expanded','false')}});
-</script>
-</body></html>
+document.addEventListener('DOMContentLoaded', function () {
+
+  const menuBtn = document.getElementById('menuBtn');
+  const menu = document.getElementById('menu');
+
+  // منوی موبایل
+  if (menuBtn && menu) {
+
+    menuBtn.type = 'button';
+
+    menuBtn.addEventListener('click', function (event) {
+      event.preventDefault();
+      event.stopPropagation();
+
+      const opened = menu.classList.toggle('open');
+
+      menuBtn.setAttribute('aria-expanded', opened ? 'true' : 'false');
+    });
+
+    // بستن منو بعد از انتخاب لینک
+    menu.querySelectorAll('a').forEach(function (link) {
+      link.addEventListener('click', function () {
+        menu.classList.remove('open');
+        menuBtn.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    // بستن منو با لمس بیرون آن
+    document.addEventListener('click', function (event) {
+      if (!menu.contains(event.target) &&
+          !menuBtn.contains(event.target)) {
+
+        menu.classList.remove('open');
+        menuBtn.setAttribute('aria-expanded', 'false');
+      }
+    });
+  }
+
+  // فعال‌سازی لینک‌های داخلی صفحه
+  document.querySelectorAll('a[href^="#"]').forEach(function (link) {
+
+    link.addEventListener('click', function (event) {
+
+      const href = link.getAttribute('href');
+
+      if (!href || href === '#') return;
+
+      const target = document.getElementById(
+        decodeURIComponent(href.substring(1))
+      );
+
+      if (!target) return;
+
+      event.preventDefault();
+
+      target.scrollIntoView({
+        behavior: 'smooth',
+        block: 'start'
+      });
+
+      history.replaceState(null, '', href);
+    });
+  });
+
+}); 
+ 
+         </script>
